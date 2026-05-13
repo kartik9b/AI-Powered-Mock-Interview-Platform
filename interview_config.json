@@ -1,0 +1,12 @@
+{
+  "roles": {
+    "Data Scientist": ["Machine Learning", "Statistics", "SQL", "Python"],
+    "Software Engineer": ["Data Structures", "System Design", "APIs"],
+    "Data Analyst": ["Tableau", "Excel", "Data Cleaning", "Visualization"]
+  },
+  "difficulty_settings": {
+    "Junior": "Focus on syntax and basic concepts.",
+    "Mid": "Focus on optimization and trade-offs.",
+    "Senior": "Focus on architecture and scalability."
+  }
+}
